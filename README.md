@@ -4,6 +4,8 @@
 
 **在线访问：<https://fuzzylogic112.github.io/pwr-sandbox/>**
 
+> **教学示意，不是核电站运行或安全分析工具。** 参数、整定值和动态过程均为简化/加速的示意值，不对应任何实际机组，不能用于运行、培训考核、应急或安全判断。
+
 ![压水堆原理沙盘截图](docs/screenshot.png)
 
 ## 能做什么
@@ -62,3 +64,7 @@ python3 -m http.server 8000
 - three.js 放在 `vendor/` 目录随仓库发布（MIT 许可，见 `vendor/three.LICENSE`），不依赖外部 CDN。
 - 网页字体从 Google Fonts 异步加载，加载失败时自动使用系统字体，不影响页面打开。
 - 自动跟随系统的浅色 / 深色模式。
+
+## 状态与许可
+
+2026-09-28 的静态演示；本轮只确认 Pages 可打开，未重新验证全部物理读数与交互。仓库目前未声明整体许可证；随仓 three.js 为 MIT，见 `vendor/three.LICENSE`。
